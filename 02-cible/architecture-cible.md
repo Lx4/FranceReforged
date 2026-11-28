@@ -1,0 +1,65 @@
+# 02 — L'Architecture Cible : refonte en grosses masses
+
+Le modèle cible repart d'une feuille blanche autour d'un principe : **un noyau public resserré, automatisé et techniquement souverain, au service de la liberté d'action, de l'excellence et de la qualité de vie des citoyens.**
+
+---
+
+## Couche 1 — Le « Kernel » numérique et IA (État-plateforme)
+
+Inspiré des architectures documentées par l'**OCDE** en **Estonie** (*X-Road*), au **Danemark** (*Borger.dk* / *MitID*) et à **Singapour** (*GovTech* / *LifeSG* / *Singpass*) :
+
+1. **Identité numérique souveraine et couche d'interopérabilité décentralisée :** pas de méga-base centralisée unique (risque cyber), mais un bus d'échange chiffré entre registres existants avec traçabilité citoyenne en temps réel (chaque citoyen voit qui a consulté ses données et pourquoi).
+2. **Principe absolu du *Once-Only* (« Dites-le-nous une fois ») :** interdiction légale pour une administration de redemander une information déjà détenue ailleurs par l'État.
+3. **Interface unique par « moments de vie » :** naissance, scolarité, emploi, création d'entreprise, maladie, logement, retraite — l'organigramme administratif devient invisible pour l'usager.
+4. **Séparation stricte *Code déterministe* vs *IA* :**
+   * **Code ouvert et déterministe (`Rules as Code`) :** le calcul fiscal et social (impôts, aides, droits) est exécuté par un moteur exact, auditable, sans hallucination, avec **versement automatique des droits à la source**.
+   * **IA en interface et en copilote :** accueil en langage naturel, pré-remplissage, synthèse de dossiers complexes, détection d'anomalies, assistance aux soignants, magistrats et agents publics. Toute décision engageant une sanction ou un recours reste sous responsabilité humaine.
+
+---
+
+## Couche 2 — Un État central resserré (7 pôles stratégiques)
+
+Au lieu d'une prolifération de ministères, secrétariats et opérateurs en silos, le niveau national se concentre sur 7 responsabilités cœur :
+
+1. **Défense, Diplomatie & Sécurité intérieure** (armées, renseignement, cyberdéfense, police/gendarmerie).
+2. **Justice** (magistrats, greffes augmentés par l'IA, administration pénitentiaire, exécution effective des peines).
+3. **Finances & Moteur fiscal-social unifié** (collecte de l'impôt et versement automatique des prestations sur une tuyauterie unique).
+4. **Santé & Protection sociale** (assurance maladie unifiée, stratégie hospitalière, recherche médicale et prévention).
+5. **Éducation, Sciences & Excellence** (socle fondamental exigeant, filières scientifiques/techniques, recherche souveraine, apprentissage et compagnonnage).
+6. **Infrastructures critiques, Énergie & Souveraineté industrielle** (nucléaire, réseaux, rail, eau, sécurité d'approvisionnement).
+7. **Agence Tech & IA transverse (modèle *GDS* / *GovTech*) :** ingénieurs seniors internes, maîtrise du code souverain, standards communs et droit de veto sur les dépenses IT redondantes.
+
+---
+
+## Couche 3 — Un territoire lisible à 2 niveaux (zéro compétence croisée)
+
+S'inspirant de la clarification opérée au **Danemark** en 2007 (passé de 271 communes + 14 comtés à 98 municipalités + 5 régions centrées sur la santé, analysé par l'**OCDE**), la cible remplace l'empilement actuel par deux niveaux distincts :
+
+* **Niveau 1 — Le Bassin de vie (échelle locale concrète) :** écoles, urbanisme et qualité du bâti, mobilités locales, voirie, déchets, eau, et **guichet humain physique unique** (accompagnement des personnes éloignées du numérique, situations sociales complexes, lien de proximité).
+* **Niveau 2 — La Grande Région (santé et grandes infrastructures) :** pilotage de l'offre hospitalière et de soins territoriale, transports régionaux lourds, grands équipements et aménagement stratégique.
+
+---
+
+## Couche 4 — Le socle civique et les compétences essentielles
+
+* **Un cadre républicain assumé :** ancré dans l'histoire du pays, la langue, l'autorité de la loi commune et la laïcité (loi de 1905 : neutralité de l'État et de l'espace institutionnel, garantie de la liberté de conscience individuelle dans la sphère privée), en refusant le repli communautariste documenté par exemple dans le rapport britannique *Casey Review* (2016) tout en veillant à l'égalité réelle des chances.
+* **Accélération sur les compétences essentielles :** puisque l'IA et la robotique absorbent le travail administratif et les tâches répétitives pénibles, l'investissement massif dans la formation se concentre sur :
+  1. L'ingénierie des systèmes complexes (énergie, IA, robotique, spatial, défense, biotech).
+  2. Le soin humain et la médecine de haute précision.
+  3. L'agronomie de précision, la gastronomie, l'artisanat d'excellence et la construction noble.
+  4. La conception, l'architecture, la recherche et la transmission.
+
+---
+
+## Couche 5 — Le moteur techno-optimiste et le cadre de vie durable
+
+* **Biais pour l'action et souveraineté de production :** produire ici les briques critiques de ce que nous consommons (énergie bas-carbone abondante, calcul souverain, industrie, alimentation sans pesticides) au lieu d'externaliser nos dépendances.
+* **Du normatif court-termiste au beau durable :** dans le logement et l'aménagement, alléger la complexité procédurale tout en récompensant la durabilité sur 100+ ans (volumes, lumière, pierre, bois d'ingénierie, esthétique architecturale) plutôt que la rentabilité low-cost jetable.
+
+---
+
+## Points de débat et limites à documenter (RFCs ouvertes)
+
+* **Effet d'échelle :** la France (68 M d'habitants, ruralité vaste, outre-mer) est plus grande et diverse que l'Estonie, le Danemark ou Singapour ; la taille optimale des « bassins de vie » doit préserver le lien démocratique local.
+* **Souveraineté matérielle :** l'abondance énergétique et numérique dépend de chaînes critiques (semi-conducteurs, cuivre, terres rares) à sécuriser à l'échelle franco-européenne (point souligné par l'**Académie des technologies**).
+* **Équilibre démocratique et cyber :** l'interconnexion des données exige un contrôle indépendant strict, une résilience cyber maximale (type « ambassades de données ») et un maintien garanti des recours humains.
