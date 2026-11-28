@@ -51,9 +51,9 @@ S'inspirant de la clarification opérée au **Danemark** en 2007 (passé de 271 
 
 ---
 
-## Couche 5 — Le moteur techno-optimiste et le cadre de vie durable
+## Couche 5 — Pragmatisme du réel (*realpolitik*), capacité productive et cadre de vie durable
 
-* **Biais pour l'action et souveraineté de production :** produire ici les briques critiques de ce que nous consommons (énergie bas-carbone abondante, calcul souverain, industrie, alimentation sans pesticides) au lieu d'externaliser nos dépendances.
+* **Partir du réel et assumer des choix concrets :** face à l'incertitude technologique ou géopolitique, privilégier la survie matérielle et la capacité d'action plutôt que la paralysie idéologique (*build first, iterate*). Produire ici les briques critiques de ce que nous consommons (énergie abondante, calcul souverain, industrie, alimentation de qualité) au lieu d'importer d'ailleurs ce qu'on s'interdit de faire chez nous.
 * **Du normatif court-termiste au beau durable :** dans le logement et l'aménagement, alléger la complexité procédurale tout en récompensant la durabilité sur 100+ ans (volumes, lumière, pierre, bois d'ingénierie, esthétique architecturale) plutôt que la rentabilité low-cost jetable.
 
 ---
