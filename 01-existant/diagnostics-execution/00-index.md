@@ -26,6 +26,7 @@ D'après **Vie-publique.fr** et les rapports de suivi de la **Cour des comptes**
 2. [hopital-public.md](./hopital-public.md) — Part réelle des administratifs vs soignants (biais France/Allemagne), bureaucratisation du temps soignant (T2A et SI cloisonnés).
 3. [it-public-et-normes.md](./it-public-et-normes.md) — Fiasco du Guichet unique INPI, dépendance aux ESN, et dérive normative court-termiste dans la construction neuve.
 4. [finances-publiques-et-promesses.md](./finances-publiques-et-promesses.md) — Fossé d'exécution budgétaire 2017–2026 : chocs exogènes vs failles structurelles (impôts baissés avant les dépenses, absence de *sunset clauses*).
+5. [retraites-et-protection-sociale.md](./retraites-et-protection-sociale.md) — Le cœur de la dépense (~932 Md€ de prestations) : pourquoi l'automatisation de la gestion ne change pas l'ordre de grandeur, et quels paramètres le changent.
 
 ---
 

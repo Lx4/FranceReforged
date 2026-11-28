@@ -36,16 +36,21 @@ FranceReforged/
 │       ├── education-nationale.md            # Effectifs, pensions, attractivité, heures perdues
 │       ├── hopital-public.md                 # Admin vs soignants, bureaucratisation du soin
 │       ├── it-public-et-normes.md            # Guichet unique INPI, ESN, construction neuve
-│       └── finances-publiques-et-promesses.md # Fossé d'exécution 2017–2026
+│       ├── finances-publiques-et-promesses.md # Fossé d'exécution 2017–2026
+│       └── retraites-et-protection-sociale.md # Le cœur de la dépense : gestion vs prestations
 ├── 02-cible/
 │   └── architecture-cible.md                 # Modèle cible en grosses masses (Kernel IA, 2 strates, socle)
 ├── 03-process-transition/
 │   ├── migration-et-gouvernance.md           # Feuille de route 0–7 ans et pacte humain de transition
-│   └── verrous-execution.md                  # Les 6 garde-fous anti-dilution (sunset clauses, audits...)
+│   ├── verrous-execution.md                  # Les 6 garde-fous anti-dilution (sunset clauses, audits...)
+│   └── faisabilite-institutionnelle.md       # Niveau de norme requis par mesure (décret → Constitution → UE)
 ├── 04-moonshots/
 │   └── chantiers-vitrines.md                 # Projets physiques concrets (mobilité, bâti, énergie, agro-tech)
-└── rfcs/
-    └── 0000-template.md                      # Modèle de proposition de réforme (RFC)
+├── rfcs/
+│   ├── 0000-template.md                      # Modèle de proposition de réforme (RFC)
+│   └── 0001-remplacement-court-etablissement.md # Première RFC : absences courtes gérées par l'établissement
+└── revues/
+    └── 2026-11-28-revue-v0.1.md              # Revue critique de la v0.1 et décisions ouvertes
 ```
 
 ---

@@ -40,7 +40,7 @@ Inspiré du virage pris par le **GDS britannique** (2011) et **GovTech Singapour
 
 ## 3. Le Pacte Humain de transition (« pas juste un diff GitHub »)
 
-Le rapport conjoint **IGF-IGAS-IGA (2026)** estime qu'environ un agent public sur cinq est exposé à l'IA, et l'**OCDE** souligne que la vague actuelle touche le cœur des métiers administratifs et intellectuels intermédiaires (public et privé). Une transformation légitime repose sur quatre engagements envers les personnes concernées :
+Le rapport conjoint **IGF-IGAS-IGA** sur le déploiement de l'IA dans les administrations publiques ([fiche Vie-publique](https://www.vie-publique.fr/rapport/303927-le-deploiement-de-lintelligence-artificielle-dans-les-administrations), publié en juillet 2026) estime qu'environ un agent public sur cinq (~1,13 million) est exposé à l'IA, les fonctions support et administratives étant les plus touchées ; il décrit toutefois des gains de temps d'abord diffus (courbe en « J »). L'**OCDE** souligne que la vague actuelle touche le cœur des métiers administratifs et intellectuels intermédiaires (public et privé). Une transformation légitime repose sur cinq engagements envers les personnes concernées :
 
 1. **Visibilité sur 5 à 10 ans :** publier une cartographie claire des fonctions administratives ou répétitives vouées à être automatisées, pour supprimer l'angoisse de l'effet falaise.
 2. **Passerelles de reconversion rémunérées :** flécher une partie des économies réalisées sur le *back-office* vers des parcours de reconversion réels (1 à 2 ans financés) vers les métiers utiles en tension : santé/soin, artisanat et construction patrimoniale, éducation, agronomie, ingénierie, médiation de terrain.

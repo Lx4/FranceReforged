@@ -14,7 +14,7 @@ artefacts_cibles: [courbe-promesses-vs-reel-2017-2026, matrice-blocages-reformes
 * **Exécution constatée :**
   * **Dépenses publiques :** restées durablement parmi les plus élevées de l'OCDE (~57 % du PIB, >1 600 Md€).
   * **Effectifs publics :** en hausse globale sur la période (~5,85 M d'agents), l'objectif de -120 000 ayant été abandonné.
-  * **Dette publique :** passée d'environ **2 280 Md€ (~101 % du PIB)** en 2017 à plus de **3 400–3 500 Md€ (~115–120 % du PIB)**, avec un déficit durablement au-dessus de 5 % du PIB et une remontée lourde de la charge d'intérêts.
+  * **Dette publique :** passée d'environ **2 220–2 260 Md€ (~97 à 98,5 % du PIB selon les révisions successives des comptes nationaux, [INSEE](https://www.insee.fr/fr/statistiques/3547441))** fin 2017 à plus de **3 400–3 500 Md€ (~115–120 % du PIB)**, avec un déficit durablement au-dessus de 5 % du PIB et une remontée lourde de la charge d'intérêts.
 
 ---
 

@@ -42,7 +42,7 @@ S'inspirant de la clarification opérée au **Danemark** en 2007 (passé de 271 
 
 ## Couche 4 — Le socle civique et les compétences essentielles
 
-* **Un cadre républicain assumé :** ancré dans l'histoire du pays, la langue, l'autorité de la loi commune et la laïcité (loi de 1905 : neutralité de l'État et de l'espace institutionnel, garantie de la liberté de conscience individuelle dans la sphère privée), en refusant le repli communautariste documenté par exemple dans le rapport britannique *Casey Review* (2016) tout en veillant à l'égalité réelle des chances.
+* **Un cadre républicain assumé :** ancré dans l'histoire du pays, la langue, l'autorité de la loi commune et la laïcité (loi de 1905 : neutralité de l'État et des services publics, garantie de la liberté de conscience et du libre exercice des cultes, y compris en public, dans les seules limites de l'ordre public), en refusant le repli communautariste documenté par exemple dans le rapport britannique *Casey Review* (2016) tout en veillant à l'égalité réelle des chances.
 * **Accélération sur les compétences essentielles :** puisque l'IA et la robotique absorbent le travail administratif et les tâches répétitives pénibles, l'investissement massif dans la formation se concentre sur :
   1. L'ingénierie des systèmes complexes (énergie, IA, robotique, spatial, défense, biotech).
   2. Le soin humain et la médecine de haute précision.
@@ -63,3 +63,15 @@ S'inspirant de la clarification opérée au **Danemark** en 2007 (passé de 271 
 * **Effet d'échelle :** la France (68 M d'habitants, ruralité vaste, outre-mer) est plus grande et diverse que l'Estonie, le Danemark ou Singapour ; la taille optimale des « bassins de vie » doit préserver le lien démocratique local.
 * **Souveraineté matérielle :** l'abondance énergétique et numérique dépend de chaînes critiques (semi-conducteurs, cuivre, terres rares) à sécuriser à l'échelle franco-européenne (point souligné par l'**Académie des technologies**).
 * **Équilibre démocratique et cyber :** l'interconnexion des données exige un contrôle indépendant strict, une résilience cyber maximale (type « ambassades de données ») et un maintien garanti des recours humains.
+
+---
+
+## Tensions internes à arbitrer (ajout v0.2)
+
+Ces points ne sont pas des objections extérieures mais des contradictions entre documents du dépôt. Chacun mérite une RFC d'arbitrage.
+
+* **La cible ne touche pas le cœur de la dépense.** La cartographie montre que protection sociale + santé pèsent ~57 % de la dépense, alors que les couches 1 à 3 traitent surtout l'organisation et le *back-office*. Voir [retraites-et-protection-sociale.md](../01-existant/diagnostics-execution/retraites-et-protection-sociale.md) : les frais de gestion sont un petit multiple de 10 Md€, les prestations approchent 1 000 Md€. Il faut soit assumer que le projet vise la **qualité d'exécution** et non l'équilibre des comptes, soit ouvrir le chantier des paramètres (âge, indexation, niveau des prestations).
+* **Libéral par défaut ou colbertisme ?** Le principe directeur fait confiance au marché, mais les moonshots et la couche 5 reposent sur la commande publique, des filières désignées et une préférence nationale. Règle d'arbitrage proposée : l'État n'intervient en acheteur-ancre que là où une défaillance de marché est documentée (monopole naturel, externalité de souveraineté, horizon > 15 ans), et chaque intervention porte sa propre *sunset clause*.
+* **Dérégulation ou nouvelles exigences dans la construction ?** « Moins de normes » et « bâtir pour 150 ans avec plus de volume et de lumière » sont deux réglementations différentes, pas une absence de réglementation. De plus, la cause racine identifiée dans le diagnostic est le **prix du foncier**, sur lequel la cible ne propose aucun levier (droit à construire, fiscalité foncière, densification).
+* **Horizon de 7 ans contre capital politique de 12–18 mois.** Le verrou 1 constate l'érosion rapide du capital politique, mais la bascule territoriale est placée en années 4 à 7, soit après une alternance possible. Voir [faisabilite-institutionnelle.md](../03-process-transition/faisabilite-institutionnelle.md) pour le séquençage par niveau de norme.
+* **Deux niveaux territoriaux et lien démocratique.** Passer de ~35 000 communes à des bassins de vie supprime l'échelon auquel les citoyens font le plus confiance. La cible doit dire ce que devient la mairie (guichet et représentation sans budget propre ? commune déléguée ?).

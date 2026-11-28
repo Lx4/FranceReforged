@@ -27,6 +27,6 @@ Corrigez un chiffre, ajoutez une source internationale pertinente (Estonie, Dane
 ---
 
 ## Règles de qualité des débats
-* **Chiffres et sources obligatoires** sur tout diagnostic de l'existant.
+* **Chiffres et sources obligatoires** sur tout diagnostic de l'existant. Format attendu : organisme, titre, **année du chiffre** et **lien direct** vers la publication. Un chiffre relevé dans une synthèse ou la presse est signalé comme « à recouper ».
 * **Attaquer les systèmes et les mauvaises règles, jamais les personnes.**
 * **Biais pour le concret :** privilégier ce qui peut être testé sur un territoire pilote en 18 mois plutôt que des théories abstraites impossibles à implémenter.
