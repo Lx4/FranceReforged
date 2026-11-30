@@ -43,11 +43,10 @@ S'inspirant de la clarification opérée au **Danemark** en 2007 (passé de 271 
 ## Couche 4 — Le socle civique et les compétences essentielles
 
 * **Un cadre républicain assumé :** ancré dans l'histoire du pays, la langue, l'autorité de la loi commune et la laïcité (loi de 1905 : neutralité de l'État et des services publics, garantie de la liberté de conscience et du libre exercice des cultes, y compris en public, dans les seules limites de l'ordre public), en refusant le repli communautariste documenté par exemple dans le rapport britannique *Casey Review* (2016) tout en veillant à l'égalité réelle des chances.
-* **Accélération sur les compétences essentielles :** puisque l'IA et la robotique absorbent le travail administratif et les tâches répétitives pénibles, l'investissement massif dans la formation se concentre sur :
-  1. L'ingénierie des systèmes complexes (énergie, IA, robotique, spatial, défense, biotech).
-  2. Le soin humain et la médecine de haute précision.
-  3. L'agronomie de précision, la gastronomie, l'artisanat d'excellence et la construction noble.
-  4. La conception, l'architecture, la recherche et la transmission.
+* **Humains aux commandes (*Human in Control*) et compétences essentielles :** plutôt que de cantonner artificiellement l'IA aux « corvées » (approche fragile face à l'essor de systèmes d'IA généralistes ou superintelligents), la cible exploite **toutes les capacités de l'IA et de la robotique** — y compris en recherche, diagnostic, conception et ingénierie — tout en gardant les humains sur trois fonctions irremplaçables :
+  1. **Arbitrer les objectifs et les valeurs** (ce qui est juste, beau, souhaitable ; quel risque accepter).
+  2. **Exercer le contrôle souverain, l'audit et la responsabilité démocratique** (droit de veto, justice, monopole de la force, maîtrise des infrastructures physiques et numériques).
+  3. **Incarner le lien humain, la création et la vie vécue** (soin relationnel, transmission, artisanat, art, sport, communauté) — en formant des citoyens capables de **piloter, critiquer et orienter** des systèmes ultra-puissants et en découplant progressivement la dignité humaine de la seule productivité face à la machine.
 
 ---
 

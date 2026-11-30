@@ -11,10 +11,10 @@
 
 ---
 
-## Principes directeurs (v0.1)
+## Principes directeurs (v0.2)
 
 * **Servir les gens, pas l'organigramme :** partir des besoins concrets des citoyens (sécurité, justice, santé, logement, alimentation, éducation, temps de vie) et non des silos ministériels.
-* **L'IA et les robots sur les corvées, les humains sur l'excellence :** automatiser le *back-office* bureaucratique et les tâches répétitives/pénibles pour concentrer les moyens humains sur le soin, l'ingénierie, la science, la transmission, la création et le savoir-faire.
+* **Capacités IA sans plafond, humains aux commandes (*Human in Control*) :** mobiliser tout le potentiel de l'IA et de la robotique — des tâches répétitives jusqu'aux frontières de la science, de la médecine et de l'ingénierie — sans brider leurs capacités, tout en gardant les humains maîtres des objectifs, des arbitrages de valeurs, du contrôle démocratique/souverain et du sens de la vie vécue.
 * **Confiance par défaut au marché et aux acteurs de terrain :** philosophie libérale par défaut — libérer l'initiative, la concurrence et la responsabilité locale ; n'ajouter de régulation qu'en cas de défaillance prouvée et la soumettre à évaluation.
 * **Pragmatisme du réel (*realpolitik* industrielle et technologique) :** partir des contraintes physiques et géopolitiques telles qu'elles sont, pas telles qu'on les rêve. Face à l'incertitude, mieux vaut sécuriser notre capacité d'action, notre énergie et notre production (*build first, iterate*) plutôt que de se paralyser par idéologie, de rester « dans le noir » ou d'importer d'ailleurs ce qu'on s'interdit de faire ici.
 * **Verrouillage de l'exécution :** concevoir des mécanismes anti-dilution (*sunset clauses*, suivi contraignant des audits de la Cour des comptes, séquençage dépenses/impôts, équipes hors silos) pour éviter l'écart classique entre programme affiché et réalité.

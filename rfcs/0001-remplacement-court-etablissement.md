@@ -37,7 +37,7 @@ Chaque établissement dispose d'une **enveloppe annuelle de remplacement court**
   * Le choix du remplaçant par le chef d'établissement et l'équipe.
   * Le contenu pédagogique : un remplacement dans la discipline quand c'est possible, sinon une séance utile préparée à l'avance par l'équipe (pas de garderie).
 
-**Financement (verrou 2) :** l'enveloppe est gagée sur les ~1,5 Md€ de salaires aujourd'hui versés sans cours en face. Hypothèse à chiffrer : une heure supplémentaire de remplacement coûte moins qu'une heure perdue ne coûte déjà, donc la mesure est neutre ou favorable à budget constant dès lors que le déplacement des formations hors temps de cours réduit le volume d'absences.
+**Financement (verrou 2) :** attention au piège comptable — les ~1,5 Md€ de salaires versés sans cours en face représentent une perte de *service rendu*, pas de la trésorerie libérable (le salaire d'un titulaire en arrêt maladie reste dû). Payer un remplaçant crée donc un **coût net supplémentaire**, qui doit être financé explicitement par : (1) la réduction à la source des absences évitables (formations et jurys déplacés hors temps de cours), et (2) le redéploiement de crédits existants déjà fléchés vers le remplacement court (type part remplacement du « pacte enseignant ») ou une réallocation budgétaire votée et transparente.
 
 ## 3. Inspirations et prototypes existants
 
